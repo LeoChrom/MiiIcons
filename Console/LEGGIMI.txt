@@ -1,0 +1,34 @@
+Mii Icons - Miniature su richiesta per Windows 10/11
+Progetto amatoriale, non affiliato a Nintendo. Sorgenti inclusi, senza firma digitale.
+
+1. Estrai tutto lo ZIP in una cartella locale e conservala.
+2. Clic destro su Installa.ps1 > Esegui con PowerShell (Windows PowerShell
+   5.1 e .NET Framework 4.8). Se hai la vecchia versione con il controllo
+   di Download, usa invece Aggiorna.ps1. Leggi la domanda e conferma.
+   Usa il tuo account normale. Se Windows blocca lo script mantieni attive
+   le protezioni e verifica il messaggio.
+3. Apri una cartella con Mii e seleziona Icone grandi o molto grandi.
+   Windows decide quali miniature richiedere. Anche i Mii gia presenti
+   sono compatibili. La prima richiesta richiede Internet e puo impiegare
+   qualche secondo. Per molte icone possono servire piu richieste.
+   Se necessario premi F5 oppure esci e rientra nell'account dopo l'upgrade.
+
+Funzionamento e privacy
+Il gestore delle miniature viene compilato sul PC e registrato in HKCU.
+Nessuno script di sorveglianza rimane aperto. Quando la Shell chiede una
+miniatura, il gestore legge il singolo Mii e cerca il PNG in
+%LOCALAPPDATA%\MiiIcons. Se manca, invia via HTTPS a studio.mii.nintendo.com
+i parametri dell'aspetto (anche genere e corporatura) che consentono di
+ricostruire il personaggio. Nintendo vede l'IP. Nome, autore, identificativi
+e percorso restano locali. Anche una richiesta di altre app tramite Shell
+puo attivare l'invio, inclusi file di terzi e percorsi di rete.
+Offline.ps1 blocca nuove richieste. Online.ps1 le riattiva con conferma.
+Disinstalla.ps1 rimuove il gestore e la cache PNG. Gli originali restano.
+Windows mantiene una propria cache separata e puo riusare miniature vecchie.
+
+Limiti
+Sono gestiti solo file Mii singoli di struttura compatibile nelle estensioni
+elencate da Installa.ps1. .chd escluso. Le associazioni gia occupate da
+altri gestori sono saltate. Se il servizio e irraggiungibile la nuova icona
+puo mancare. Riprova dopo due minuti. Serve la visualizzazione miniature.
+Riferimento conversione dati: MiiToStudio di Arian Kordi.

@@ -1,0 +1,25 @@
+Mii Icons per Windows - Console
+Estrai l'intera cartella e apri Avvia.cmd. Conserva la cartella.
+Richiede Windows PowerShell 5.1 e .NET Framework 4.8. Sorgenti inclusi,
+pacchetto non firmato. Se Windows blocca gli script, verifica il messaggio
+e lascia attive le protezioni.
+
+La finestra rileva la versione locale. Usa Installa al primo utilizzo
+o Aggiorna se hai il vecchio monitoraggio di Download. Se il componente
+su richiesta e gia attivo, puoi gestirlo direttamente.
+
+Scegli file Mii permette la selezione multipla. La galleria visualizza
+gli ultimi 60 ritratti distinti della cache. Fai clic su un'immagine per
+selezionarne il PNG. Aggiorna vista rilegge la cartella. Aggiorna Esplora
+file segnala una modifica alla Shell. Windows mantiene una cache propria.
+Per la rimozione scegli Gestisci > Disinstalla Mii Icons.
+
+In modalita online Windows puo inviare i tratti del personaggio a
+studio.mii.nintendo.com quando manca il ritratto, anche per richieste
+di altre app. Nintendo vede il tuo IP e puo ricostruire il personaggio.
+Nomi e identificativi restano sul PC. Passa offline sospende gli invii.
+La finestra usa PowerShell solo durante l'apertura e la gestione.
+Il componente di Esplora file resta disponibile dopo la chiusura.
+
+Riferimento per la conversione: MiiToStudio di Arian Kordi.
+Versione 2.2 - Correzione trasparenza dopo spostamento o rinomina. Per la versione precedente scegli Aggiorna dalla console. Per le vecchie miniature seleziona i file con Scegli file Mii.
